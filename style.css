@@ -101,6 +101,7 @@ h2 {
   display: flex;
   justify-content: center;
   gap: 12px;
+  margin-top: 2rem;
   margin-bottom: 20px;
 }
 
@@ -116,7 +117,7 @@ h2 {
   content: "";
   position: absolute;
   top: -30px; 
-  left: 20%;
+  left: 15%;
   transform: translateX(-30%);
   width: 14px;
   height: 28px;
@@ -313,6 +314,11 @@ h2 {
   .candles-row {
   margin-top: 1.7rem;
   margin-bottom: 15px;
+  }
+
+  .flame {
+  width: 10px;
+  height: 20px;
 }
 
   .candle {
@@ -321,8 +327,8 @@ h2 {
   }
   
   .candle::before {
-    left: 15%;
-    top: -20px; 
+    left: 12%;
+    top: -30px; 
   }
   
     .balloon {
