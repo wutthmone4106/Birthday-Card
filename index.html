@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday My Cutie🎀</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="cake">💖 🎂 ✨</div>
+      <h1>Happy 9th Birthday!</h1>
+      <h2>💖 To my adorable Mudra 💖</h2>
+
+      <!-- Cousin's photo -->
+      <!-- Replace cousin.jpg with your photo -->
+      <img src="birthday girl/mudra4.jpg" alt="Birthday Girl" class="photo" />
+      <img src="birthday girl/mudra6.jpg" alt="Birthday Girl" class="photo" />
+      <img src="birthday girl/mudra1.jpg" alt="Birthday Girl" class="photo" />
+      <img src="birthday girl/mudra2.jpg" alt="Birthday Girl" class="photo" />
+      <img src="birthday girl/mudra5.jpg" alt="Birthday Girl" class="photo" />
+
+      <div id="message">
+        Click a button below to open your birthday surprises! 🎁
+      </div>
+
+      <div id="candles-top" class="candles-row"></div>
+
+      <button class="button" onclick="showMessage()">💌 Message</button>
+      <button class="button" onclick="releaseBalloons()">🎈 Balloons</button>
+      <button class="button" onclick="throwConfetti()">🎉 Big Surprise!</button>
+      <button class="button" onclick="showTopCandles()">🕯️ Blow Candles</button>
+      <button class="button" onclick="openGift()">🎁 Secret Gift</button>
+
+      <div class="stickers">🧸🌸🦋🍭🦄💫</div>
+    </div>
+
+    <!-- Secret Gift Popup -->
+    <div class="popup" id="popup">
+      <div class="popup-content">
+        <span class="close-btn" onclick="closeGift()">✖</span>
+        <h3>💝 Surprise! 💝</h3>
+        <p>
+          You are the brightest, kindest, most magical 9-year-old ever! 🌟<br />
+          Never forget how loved you are! 💖✨
+        </p>
+        <div id="stars"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
