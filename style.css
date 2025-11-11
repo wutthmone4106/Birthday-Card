@@ -133,9 +133,9 @@ h2 {
 #message {
   color: #555;
   font-size: 1rem;
-  margin: 20px 0;
-  line-height: 1.6;
-  min-height: 60px;
+  margin: 10px 0;
+  line-height: 4;
+  min-height: 30px;
 }
 
 .balloon {
@@ -206,4 +206,125 @@ h2 {
 @keyframes twinkle {
   0%, 100% { opacity: 0; transform: scale(0.8) rotate(0deg); }
   50% { opacity: 1; transform: scale(1.2) rotate(180deg); }
+}
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .card {
+    width: 90%;
+    padding: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  .photo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .cake {
+    font-size: 60px;
+  }
+
+  .button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  #candles {
+    gap: 6px;
+  }
+
+  .candle {
+    width: 15px;
+    height: 50px;
+  }
+
+  .candle::before {
+    width: 10px;
+    height: 20px;
+  }
+
+  .stickers {
+    font-size: 24px;
+  }
+
+  .popup-content {
+    width: 250px;
+    padding: 20px;
+  }
+
+  .popup-content h3 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 0.9rem;
+  }
+
+  .photo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .cake {
+    font-size: 50px;
+  }
+
+  .button {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  #candles {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  .candle {
+    width: 12px;
+    height: 40px;
+  }
+
+  .candle::before {
+    width: 8px;
+    height: 15px;
+  }
+
+  .stickers {
+    font-size: 20px;
+  }
+
+  #message {
+    font-size: 0.9rem;
+  }
+
+  .popup-content {
+    width: 220px;
+    padding: 15px;
+  }
+
+  .popup-content h3 {
+    font-size: 1rem;
+  }
 }
